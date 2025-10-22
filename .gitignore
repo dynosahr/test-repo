@@ -1,2 +1,3 @@
 # My firsd .gitignor
 logs
+*.exe
