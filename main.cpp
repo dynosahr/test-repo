@@ -1,4 +1,4 @@
 #include Warrior.h
 
-void TestFunction();
+void TESTFUNCTION();
 int main() {}
